@@ -14,11 +14,7 @@ public class Config
         // 1. Находим папку проекта
         var projectRoot = GetProjectRootDirectory();
         
-        // 2. Проверяем существование файлов
-        var appSettingsPath = Path.Combine(projectRoot, "appsettings.json");
-        var devSettingsPath = Path.Combine(projectRoot, "appsettings.Development.json");
-        
-        // 3. Строим конфигурацию
+        // 2. Строим конфигурацию
         Configuration = new ConfigurationBuilder()
             .SetBasePath(projectRoot)
             .AddJsonFile("appsettings.json", optional: false)  // Обязательный
