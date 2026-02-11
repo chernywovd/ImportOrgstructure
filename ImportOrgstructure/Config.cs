@@ -60,28 +60,15 @@ public class Config
         }
     }
     
-    // URL для подключения (Prod и Test)
-    // public static readonly string UrlForConn = "https://sts.in.top/connect/token";
+    // URL для подключения
     public static string UrlForConn => GetValue<string>("Connection:UrlForConn");
-    
-    
-    
-    // Заголовок
-    public static readonly Dictionary<string, string> Headers = new Dictionary<string, string>
-    {
-        { "Content-Type", "application/x-www-form-urlencoded" }
-    };
 
     // Клиентские данные компании
     public static string ClientId => GetValue<string>("Connection:ClientId");
     public static string ClientSecret => GetValue<string>("Connection:ClientSecret");
     public static int ClientCompany => GetValue<int>("Connection:ClientCompany");
     
-    // API URLs (Prod и Test)
-    // public static readonly string UrlCreateDepartment = "https://api.in.top/api/es/v1/ClientOrgstructure/department/create";
-    // public static readonly string UrlCreatePosition = "https://api.in.top/api/es/v1/ClientOrgstructure/position/create";
-    // public static readonly string UrlInvitationOfExpert = "https://api.in.top/api/es/v1/ClientOrgstructure/position/update/expert";
-    
+    // API URLs
     public static string UrlCreateDepartment => GetValue<string>("ApiEndpoints:CreateDepartment");
     public static string UrlCreatePosition => GetValue<string>("ApiEndpoints:CreatePosition");
     public static string UrlInvitationOfExpert => GetValue<string>("ApiEndpoints:InvitationOfExpert");

@@ -14,6 +14,7 @@ internal class Program
     public static async Task Main(string[] args)
     {
         var httpClient = Config.HttpClient;
+        
         // Получаем токен для подключения к апи
         var connection = new SettingConnection();
         var jsonWithToken = await connection.GetTokenAsync();
@@ -22,9 +23,6 @@ internal class Program
         {
             throw new Exception("Не удалось получить токен из ответа сервера");
         }
-        
-        
-        
         
         // Подключение к Excel файлу
         var excelConnector = new ConnectingExcel();
