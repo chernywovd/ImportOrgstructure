@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.dbmdl
+*.exe
+*.dll
+*.pdb
+
+# Конфигурационные файлы с секретами
+appsettings.*.json
+!appsettings.json
+!appsettings.*.example.json
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Логи
+logs/
+*.log
+
+# Временные файлы
+*.tmp
+*.temp
